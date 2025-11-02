@@ -1,0 +1,5 @@
+{
+  "name": "Cinematic Cat Video Generator",
+  "description": "Upload a photo of a cat and generate a cinematic, photorealistic video clip using Gemini's Veo model.",
+  "requestFramePermissions": []
+}
